@@ -1,0 +1,76 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    margin: 0;
+    padding: 20px;
+}
+
+.header {
+    background: #a8d08d;
+    padding: 20px;
+    text-align: center;
+    border: 3px solid black;
+    width: 90%;
+    margin: auto;
+}
+
+.header h1 {
+    margin: 0;
+}
+
+.highlight {
+    color: #0e54a3;
+}
+
+.email {
+    margin-top: 10px;
+    display: block;
+    color: #0e54a3;
+    text-decoration: none;
+}
+
+.section {
+    background: #dce6f2;
+    padding: 20px;
+    border: 2px solid #d09855;
+    width: 90%;
+    margin: 30px auto;
+}
+
+.section h2,
+.section h3 {
+    text-align: center;
+    color: #4b6e29;
+    font-style: italic;
+}
+
+.network {
+    text-align: center;
+}
+
+.network img {
+    width: 300px;
+}
+
+table {
+    width: 70%;
+    margin: auto;
+    border-collapse: collapse;
+}
+
+table th, table td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+.slideshow {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.slideshow img {
+    width: 1200px;
+    border-radius: 10px;
+}
